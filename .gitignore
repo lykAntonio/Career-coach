@@ -35,3 +35,5 @@ outputs/
 
 # local migrated image asset not used by the app
 cbcadb4ffc03343778202f61b1a31e11.jpg
+.vercel
+.env*
